@@ -1,0 +1,27 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h1>Listado de productos</h1>
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <label>Dirección de envio</label>
+    <input type="text" name="direccion" class="form-control"/>
+    <button class="btn btn-warning">Realizar pedido</button>
+    <ul class="list-group">
+        <li class="list-group-item">
+            <input type="checkbox" name="producto" value="Tesla 40.000€" />Tesla 40.000€
+        </li>
+        <li class="list-group-item">
+            <input type="checkbox" name="producto" value="IPhone 25 5.00€" />IPhone 25 5.00€
+        </li>
+        <li class="list-group-item">
+            <input type="checkbox" name="producto" value="Ordenador Gaming 2.500€" />Ordenador Gaming 2.500€
+        </li>
+        <li class="list-group-item">
+            <input type="checkbox" name="producto" value="Arbitros Negreira 900.000€"/>Arbitros Negreira 900.000€
+        </li>
+    </ul>
+</form>
